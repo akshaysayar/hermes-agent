@@ -117,7 +117,7 @@ if (import.meta.env.MODE !== 'production' || import.meta.env.VITE_PERF_PROBE ===
 }
 
 if (winParam === 'hud') {
-  document.title = 'Hermes HUD'
+  document.title = 'vyom HUD'
 }
 
 // Each transparent root used to force its host layers see-through when it

@@ -3,32 +3,32 @@ import type { TranslationOverrides } from './define-locale'
 // The boot screen's copy (including the update-hold screen), composed by fr.ts.
 export const frBoot = {
   boot: {
-    ready: 'Hermes Desktop est prêt',
+    ready: 'vyom Desktop est prêt',
     loadingDesktopHeadline: 'Chargement de l’app de bureau…',
     loadingSubtitle: 'Elle s’ouvre ici dès que votre agent est prêt. Cela peut prendre un moment.',
     desktopBootFailedWithMessage: message => `Échec du démarrage : ${message}`,
     steps: {
       connectingGateway: 'Connexion au gateway desktop',
-      loadingSettings: 'Chargement des paramètres Hermes',
+      loadingSettings: 'Chargement des paramètres vyom',
       loadingSessions: 'Chargement des sessions récentes',
-      retryingRemoteBackend: 'Reconnexion au backend Hermes distant…',
+      retryingRemoteBackend: 'Reconnexion au backend vyom distant…',
       startingDesktopConnection: 'Démarrage de la connexion desktop',
-      startingHermesDesktop: 'Démarrage de Hermes Desktop…'
+      startingHermesDesktop: 'Démarrage de vyom Desktop…'
     },
     // Les textes de démarrage de la Webapp : un onglet de navigateur ne nomme pas l’app de bureau (lib/boot-copy).
     webapp: {
-      ready: 'Hermes est prêt',
+      ready: 'vyom est prêt',
       loadingHeadline: 'Chargement de l’app web…',
       steps: {
         startingConnection: 'Démarrage de la connexion',
-        startingHermes: 'Démarrage de Hermes…'
+        startingHermes: 'Démarrage de vyom…'
       }
     },
     errors: {
-      backgroundExited: "Le processus en arrière-plan de Hermes s'est arrêté.",
-      backgroundExitedDuringStartup: "Le processus en arrière-plan de Hermes s'est arrêté pendant le démarrage.",
+      backgroundExited: "Le processus en arrière-plan de vyom s'est arrêté.",
+      backgroundExitedDuringStartup: "Le processus en arrière-plan de vyom s'est arrêté pendant le démarrage.",
       backendStopped: 'Backend arrêté',
-      restartHermes: 'Redémarrer Hermes',
+      restartHermes: 'Redémarrer vyom',
       openLogs: 'Ouvrir les journaux',
       desktopBootFailed: 'Échec du démarrage',
       gatewayConnectionLost: 'Connexion au gateway perdue',
@@ -43,18 +43,18 @@ export const frBoot = {
       ipcBridgeUnavailable: 'Le pont IPC du desktop est indisponible.'
     },
     causes: {
-      exitedEarly: "Le service en arrière-plan de Hermes s'est arrêté juste après son démarrage.",
-      timedOut: "Le service en arrière-plan de Hermes n'a pas répondu à temps.",
-      permission: "Hermes n'a pas pu écrire dans son dossier de données (problème d'autorisation).",
-      diskFull: "Le disque est plein ; Hermes n'a donc pas pu démarrer.",
-      portInUse: 'Un autre programme utilise le port réseau nécessaire à Hermes.',
+      exitedEarly: "Le service en arrière-plan de vyom s'est arrêté juste après son démarrage.",
+      timedOut: "Le service en arrière-plan de vyom n'a pas répondu à temps.",
+      permission: "vyom n'a pas pu écrire dans son dossier de données (problème d'autorisation).",
+      diskFull: "Le disque est plein ; vyom n'a donc pas pu démarrer.",
+      portInUse: 'Un autre programme utilise le port réseau nécessaire à vyom.',
       installMissing:
-        "Une partie de l'installation de Hermes est manquante. Choisissez Réparer l'installation pour la restaurer.",
+        "Une partie de l'installation de vyom est manquante. Choisissez Réparer l'installation pour la restaurer.",
       savedState:
-        "Cette version de Hermes ne peut pas lire une partie de votre travail enregistré ; elle n'a donc pas démarré."
+        "Cette version de vyom ne peut pas lire une partie de votre travail enregistré ; elle n'a donc pas démarré."
     },
     failure: {
-      title: "Hermes n'a pas pu démarrer",
+      title: "vyom n'a pas pu démarrer",
       description:
         "Le gateway en arrière-plan n'a pas pu se lancer. Essayez l'une des étapes de récupération ci-dessous. Rien ici ne supprime vos conversations ou paramètres.",
       details: 'Détails',
@@ -70,7 +70,7 @@ export const frBoot = {
       repairHint: "La réparation relance l'installateur et peut prendre quelques minutes sur une machine neuve.",
       savedStateGuide: 'Ouvrir le guide de récupération',
       savedStateHint:
-        "Si vous êtes récemment revenu à une version plus ancienne de Hermes, réinstallez la plus récente. Sinon, suivez le guide pour restaurer vos conversations d'avant la mise à jour.",
+        "Si vous êtes récemment revenu à une version plus ancienne de vyom, réinstallez la plus récente. Sinon, suivez le guide pour restaurer vos conversations d'avant la mise à jour.",
       remoteSignInHint: signInLabel =>
         `Déconnecte la session navigateur distante enregistrée, puis ouvre ${signInLabel}. Utilisez le gateway local pour passer au backend intégré.`,
       signOutAndSignIn: 'Se déconnecter et se reconnecter',
@@ -96,31 +96,31 @@ export const frBoot = {
       identityProvider: "votre fournisseur d'identité"
     },
     updateHold: {
-      title: 'Une mise à jour précédente bloque encore Hermes',
-      titleUnverified: 'Hermes ne peut pas confirmer la fin de la dernière mise à jour',
+      title: 'Une mise à jour précédente bloque encore vyom',
+      titleUnverified: 'vyom ne peut pas confirmer la fin de la dernière mise à jour',
       description:
-        "Hermes attend avant de démarrer pour ne pas charger des fichiers qu'une mise à jour modifie peut-être encore. Il démarre tout seul dès que le blocage cesse.",
+        "vyom attend avant de démarrer pour ne pas charger des fichiers qu'une mise à jour modifie peut-être encore. Il démarre tout seul dès que le blocage cesse.",
       heldByProcess: pid =>
-        `La mise à jour (processus ${pid}) s'est terminée, mais un processus qu'elle a lancé bloque encore l'installation de Hermes.`,
+        `La mise à jour (processus ${pid}) s'est terminée, mais un processus qu'elle a lancé bloque encore l'installation de vyom.`,
       heldUnknown:
-        "Une mise à jour s'est terminée, mais un processus qu'elle a lancé bloque encore l'installation de Hermes.",
+        "Une mise à jour s'est terminée, mais un processus qu'elle a lancé bloque encore l'installation de vyom.",
       unverified:
-        "L'assistant de mise à jour n'a pas pu vérifier qui détient l'installation de Hermes. Hermes continue de vérifier.",
+        "L'assistant de mise à jour n'a pas pu vérifier qui détient l'installation de vyom. vyom continue de vérifier.",
       since: time => `En attente depuis ${time}`,
       lastChecked: time => `Dernière vérification ${time}`,
       recoveryHint:
-        "Cela se règle généralement en quelques minutes. Sinon : quittez Hermes, arrêtez les processus git ou hermes restants (ou redémarrez l'ordinateur), puis rouvrez Hermes.",
+        "Cela se règle généralement en quelques minutes. Sinon : quittez vyom, arrêtez les processus git ou hermes restants (ou redémarrez l'ordinateur), puis rouvrez vyom.",
       checkAgain: 'Vérifier à nouveau',
-      quit: 'Quitter Hermes',
+      quit: 'Quitter vyom',
       openLogs: 'Ouvrir les journaux',
       startAnyway: 'Démarrer quand même…',
-      confirmTitle: 'Démarrer Hermes alors que la mise à jour le bloque encore ?',
+      confirmTitle: 'Démarrer vyom alors que la mise à jour le bloque encore ?',
       confirmBody:
-        'Le processus de mise à jour restant modifie peut-être encore les fichiers de Hermes. Démarrer maintenant peut charger une installation à moitié mise à jour, qui risque de ne pas fonctionner avant une nouvelle mise à jour. Hermes consigne ce choix dans son journal et laisse le marqueur de mise à jour en place.',
+        'Le processus de mise à jour restant modifie peut-être encore les fichiers de vyom. Démarrer maintenant peut charger une installation à moitié mise à jour, qui risque de ne pas fonctionner avant une nouvelle mise à jour. vyom consigne ce choix dans son journal et laisse le marqueur de mise à jour en place.',
       confirmKeepWaiting: 'Continuer à attendre',
       confirmStart: 'Démarrer quand même',
       startAnywayRefused:
-        "Ce qui bloque l'installation a changé avant que Hermes puisse démarrer. Vérifiez et réessayez."
+        "Ce qui bloque l'installation a changé avant que vyom puisse démarrer. Vérifiez et réessayez."
     }
   }
 } satisfies Pick<TranslationOverrides, 'boot'>

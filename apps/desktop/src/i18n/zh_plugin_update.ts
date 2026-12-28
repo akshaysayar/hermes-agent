@@ -7,7 +7,7 @@ export const zhPluginUpdate = {
   pinInspectionMismatch: pin => `尚未检查提交 ${pin}。请重新检查后再安装。`,
   updateToPin: (sha: string) => `更新到 ${sha}`,
   updateFailed: (name: string) => `无法更新 ${name}`,
-  updateDesktopHalfFailed: (name: string, reason: string) => `${name} 已在 Hermes 中更新，但此应用中的页面未更新：${reason}`,
+  updateDesktopHalfFailed: (name: string, reason: string) => `${name} 已在 vyom 中更新，但此应用中的页面未更新：${reason}`,
   updated: (name: string) => `${name} 已更新到当前目录固定提交。重启网关后生效。`,
   folderAccess: {
     title: '文件夹访问',
@@ -19,7 +19,7 @@ export const zhPluginUpdate = {
     pickerTitle: (name: string) => `为 ${name} 选择文件夹`,
     pickerButton: '允许访问',
     refusedProtected: (name: string) =>
-      `${name} 不能使用该文件夹：其中包含 Hermes 的设置、密钥或插件数据。请选择不包含它们的文件夹。`,
+      `${name} 不能使用该文件夹：其中包含 vyom 的设置、密钥或插件数据。请选择不包含它们的文件夹。`,
     loadFailed: (name: string) => `无法加载与 ${name} 共享的文件夹。`
   }
 } satisfies NonNullable<NonNullable<TranslationOverrides['skills']>['plugins']>

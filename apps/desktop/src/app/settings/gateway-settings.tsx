@@ -747,7 +747,7 @@ function GatewayConnectionSettings({ embedded, standalone }: { embedded: boolean
           onSelect={mode => setState(current => ({ ...current, mode }))}
         />
 
-        {/* Hermes Cloud: the Nous account the gateway holds, its machines and the saved Cloud rows.
+        {/* vyom Cloud: the Nous account the gateway holds, its machines and the saved Cloud rows.
           Replaces the URL/token form while in cloud mode. */}
         {state.mode === 'cloud' && !state.envOverride ? (
           <CloudModePanel

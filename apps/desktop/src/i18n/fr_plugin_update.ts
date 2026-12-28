@@ -16,13 +16,13 @@ export const frPluginUpdate: PluginUpdateTranslations = {
     pickerTitle: (name: string) => `Choisir un dossier pour ${name}`,
     pickerButton: 'Autoriser l’accès',
     refusedProtected: (name: string) =>
-      `${name} ne peut pas utiliser ce dossier : il contient des réglages, des clés ou des données de plugins Hermes. Choisissez un dossier qui ne les contient pas.`,
+      `${name} ne peut pas utiliser ce dossier : il contient des réglages, des clés ou des données de plugins vyom. Choisissez un dossier qui ne les contient pas.`,
     loadFailed: (name: string) => `Impossible de charger les dossiers partagés avec ${name}.`
   },
   updateToPin: (sha: string) => `Mettre à jour vers ${sha}`,
   updateFailed: (name: string) => `Impossible de mettre à jour ${name}`,
   updateDesktopHalfFailed: (name: string, reason: string) =>
-    `${name} a été mis à jour dans Hermes, mais pas sa page dans cette app : ${reason}`,
+    `${name} a été mis à jour dans vyom, mais pas sa page dans cette app : ${reason}`,
   updated: (name: string) =>
     `${name} mis à jour vers l’épinglage actuel du catalogue. Redémarrez le gateway pour l’appliquer.`,
   updateConsentTitle: (name: string) => `${name} demande davantage`,

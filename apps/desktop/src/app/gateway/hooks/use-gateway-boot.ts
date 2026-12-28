@@ -550,7 +550,7 @@ export function useGatewayBoot({
         const fetchPrimaryConnection = () =>
           fetchPrimaryRouteConnection(desktop, primaryConnection, userWakeOpts(source))
 
-        let conn = await withTimeout(fetchPrimaryConnection(), budget(), 'Timed out reconnecting to Hermes backend')
+        let conn = await withTimeout(fetchPrimaryConnection(), budget(), 'Timed out reconnecting to vyom backend')
 
         // A boot/connection apply that recorded a newer primary route during
         // the lookup owns the socket; recording, publishing or dialing the old
@@ -993,7 +993,7 @@ export function useGatewayBoot({
         const conn = await withTimeout(
           getWindowBackend(),
           BACKEND_BOOT_WAIT_TIMEOUT_MS,
-          'Timed out reconnecting to Hermes backend'
+          'Timed out reconnecting to vyom backend'
         )
 
         if (!ownsSwitch()) {
@@ -1200,7 +1200,7 @@ export function useGatewayBoot({
     configureGatewayRegistry({
       onServerRequest: request => {
         if (!callbacksRef.current.handleServerRequest(request)) {
-          request.fail(JSON_RPC_METHOD_NOT_FOUND, `Hermes Desktop cannot answer ${request.method}`)
+          request.fail(JSON_RPC_METHOD_NOT_FOUND, `vyom Desktop cannot answer ${request.method}`)
         }
       },
       // The primary socket has no secondary entry to carry registry identity.
@@ -1424,7 +1424,7 @@ export function useGatewayBoot({
         activeGateway()?.close('manual reconnect: active route revalidated')
 
         if (!(await ensureActiveGatewayOpen({ explicit: true }))) {
-          throw new Error('Hermes gateway is not connected')
+          throw new Error('vyom gateway is not connected')
         }
 
         return

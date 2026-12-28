@@ -8,11 +8,11 @@ export const frMemoryLayers: MemoryLayersTranslations = {
   builtinMemory: 'la mémoire intégrée seule',
   noProvider: 'Aucun — mémoire intégrée uniquement',
   noProviderDesc:
-    'Hermes utilise uniquement la couche intégrée ci-dessous. Choisissez un fournisseur externe dans Réglages › Mémoire et contexte pour en ajouter un.',
+    'vyom utilise uniquement la couche intégrée ci-dessous. Choisissez un fournisseur externe dans Réglages › Mémoire et contexte pour en ajouter un.',
   providerDesc: name => `${name} ajoute son propre rappel à chaque session, en plus de la couche intégrée.`,
   providerNotReadyDesc: name =>
     `${name} est le fournisseur enregistré, mais n’apporte aucun rappel tant qu’il n’est pas prêt. La couche intégrée fonctionne dans tous les cas.`,
-  providerUnknownDesc: name => `${name} est le fournisseur enregistré ; Hermes n’a pas pu lire s’il est prêt.`,
+  providerUnknownDesc: name => `${name} est le fournisseur enregistré ; vyom n’a pas pu lire s’il est prêt.`,
   statusUnavailable: 'État de la mémoire indisponible',
   statusUnavailableDesc: 'Impossible de lire quel fournisseur de mémoire est actif ni s’il est prêt.',
   retry: 'Réessayer',
@@ -28,10 +28,10 @@ export const frMemoryLayers: MemoryLayersTranslations = {
   off: 'Désactivée',
   onlyFile: file => `${file} uniquement`,
   builtinDesc:
-    'MEMORY.md et USER.md sont la mémoire propre de Hermes, indépendante de tout fournisseur externe. Les deux sont chargés dans les sessions par défaut ; les interrupteurs mémoire et profil utilisateur dans Réglages › Mémoire et contexte désactivent chacun. Un fournisseur s’ajoute à cette couche ; il ne la remplace jamais.',
+    'MEMORY.md et USER.md sont la mémoire propre de vyom, indépendante de tout fournisseur externe. Les deux sont chargés dans les sessions par défaut ; les interrupteurs mémoire et profil utilisateur dans Réglages › Mémoire et contexte désactivent chacun. Un fournisseur s’ajoute à cette couche ; il ne la remplace jamais.',
   pendingMemory: {
     title: 'Modifications de mémoire en attente',
-    description: 'Examinez les modifications qu’Hermes veut enregistrer en mémoire avant qu’elles prennent effet.',
+    description: 'Examinez les modifications qu’vyom veut enregistrer en mémoire avant qu’elles prennent effet.',
     loading: 'Chargement des modifications de mémoire en attente…',
     emptyTitle: 'Aucune modification de mémoire en attente',
     emptyDescription:
@@ -49,9 +49,9 @@ export const frMemoryLayers: MemoryLayersTranslations = {
     stale: 'Périmée',
     unpinned: 'Vérification impossible',
     staleWhy:
-      'L’entrée a changé après cette proposition : la modification ne peut pas être appliquée telle quelle. Rejetez-la, puis redemandez à Hermes.',
+      'L’entrée a changé après cette proposition : la modification ne peut pas être appliquée telle quelle. Rejetez-la, puis redemandez à vyom.',
     unpinnedWhy:
-      'Hermes ne retrouve pas l’entrée sur laquelle repose cette modification. Rejetez-la, puis redemandez à Hermes.',
+      'vyom ne retrouve pas l’entrée sur laquelle repose cette modification. Rejetez-la, puis redemandez à vyom.',
     approve: 'Approuver',
     discard: 'Rejeter',
     approveAll: 'Tout approuver',

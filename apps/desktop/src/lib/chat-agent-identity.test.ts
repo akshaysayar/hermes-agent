@@ -90,14 +90,14 @@ describe('agentNameWithMachine', () => {
 
   it('puts the machine after the agent, once', () => {
     // An untitled default agent's display name IS the machine's.
-    expect(nameOf({ display_name: 'Spark', display_name_from_machine: true }, 'Spark')).toBe('Hermes (Spark)')
+    expect(nameOf({ display_name: 'Spark', display_name_from_machine: true }, 'Spark')).toBe('vyom (Spark)')
     expect(nameOf({ display_name: 'Marco' }, 'Spark')).toBe('Marco (Spark)')
     expect(nameOf({}, 'Spark', 'beta')).toBe('Beta Hermes (Spark)')
   })
 
   it('prefers the name Bot Mode published, unless that is only the machine', () => {
     expect(nameOf({}, 'Spark', 'beta', 'Research Assistant')).toBe('Research Assistant (Spark)')
-    expect(nameOf({ display_name_from_machine: true }, 'Spark', 'alpha', 'Spark')).toBe('Hermes (Spark)')
+    expect(nameOf({ display_name_from_machine: true }, 'Spark', 'alpha', 'Spark')).toBe('vyom (Spark)')
   })
 
   it.each(['This device', '127.0.0.1:9119', 'planner'])('leaves out %s, which is no name', label => {

@@ -16,13 +16,13 @@ export const esPluginUpdate: PluginUpdateTranslations = {
     pickerTitle: (name: string) => `Elige una carpeta para ${name}`,
     pickerButton: 'Permitir acceso',
     refusedProtected: (name: string) =>
-      `${name} no puede usar esa carpeta: contiene ajustes, claves o datos de plugins de Hermes. Elige una carpeta que no los contenga.`,
+      `${name} no puede usar esa carpeta: contiene ajustes, claves o datos de plugins de vyom. Elige una carpeta que no los contenga.`,
     loadFailed: (name: string) => `No se pudieron cargar las carpetas compartidas con ${name}.`
   },
   updateToPin: (sha: string) => `Actualizar a ${sha}`,
   updateFailed: (name: string) => `No se pudo actualizar ${name}`,
   updateDesktopHalfFailed: (name: string, reason: string) =>
-    `${name} se actualizó en Hermes, pero su página en esta app no: ${reason}`,
+    `${name} se actualizó en vyom, pero su página en esta app no: ${reason}`,
   updated: (name: string) =>
     `${name} se actualizó al commit fijado actual del catálogo. Reinicia el gateway para aplicarlo.`,
   updateConsentTitle: (name: string) => `${name} pide más`,

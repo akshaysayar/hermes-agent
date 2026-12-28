@@ -2,7 +2,7 @@
 export const LOCAL_MACHINE_LABEL = 'This device'
 
 /** What a machine's untitled `default` agent reads as when the machine has no real name. */
-export const DEFAULT_AGENT_NAME = 'Hermes'
+export const DEFAULT_AGENT_NAME = 'vyom'
 
 const SCHEME = /^[a-z][a-z0-9+.-]*:\/\//i
 const IPV4 = /^\d{1,3}(?:\.\d{1,3}){3}$/

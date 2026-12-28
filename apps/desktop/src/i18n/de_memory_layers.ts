@@ -7,11 +7,11 @@ export const deMemoryLayers: MemoryLayersTranslations = {
   builtinMemory: 'nur integrierten Speicher',
   noProvider: 'Keiner — nur integrierter Speicher',
   noProviderDesc:
-    'Hermes nutzt nur die integrierte Ebene unten. Wähle unter Einstellungen › Speicher & Kontext einen externen Anbieter, um einen hinzuzufügen.',
+    'vyom nutzt nur die integrierte Ebene unten. Wähle unter Einstellungen › Speicher & Kontext einen externen Anbieter, um einen hinzuzufügen.',
   providerDesc: name => `${name} ergänzt jede Sitzung um eigene Erinnerungen, zusätzlich zur integrierten Ebene.`,
   providerNotReadyDesc: name =>
     `${name} ist der gespeicherte Anbieter, liefert aber erst Erinnerungen, wenn er bereit ist. Die integrierte Ebene funktioniert so oder so.`,
-  providerUnknownDesc: name => `${name} ist der gespeicherte Anbieter; Hermes konnte nicht lesen, ob er bereit ist.`,
+  providerUnknownDesc: name => `${name} ist der gespeicherte Anbieter; vyom konnte nicht lesen, ob er bereit ist.`,
   statusUnavailable: 'Speicherstatus nicht verfügbar',
   statusUnavailableDesc: 'Konnte nicht lesen, welcher Speicheranbieter aktiv ist und ob er bereit ist.',
   retry: 'Erneut versuchen',
@@ -27,14 +27,14 @@ export const deMemoryLayers: MemoryLayersTranslations = {
   off: 'Aus',
   onlyFile: file => `nur ${file}`,
   builtinDesc:
-    'MEMORY.md und USER.md sind Hermes’ eigener Speicher, unabhängig von externen Anbietern. Beide werden standardmäßig in Sitzungen geladen; die Schalter für Speicher und Benutzerprofil unter Einstellungen › Speicher & Kontext schalten sie einzeln ab. Ein Anbieter ergänzt diese Ebene, er ersetzt sie nie.',
+    'MEMORY.md und USER.md sind vyom’ eigener Speicher, unabhängig von externen Anbietern. Beide werden standardmäßig in Sitzungen geladen; die Schalter für Speicher und Benutzerprofil unter Einstellungen › Speicher & Kontext schalten sie einzeln ab. Ein Anbieter ergänzt diese Ebene, er ersetzt sie nie.',
   pendingMemory: {
     title: 'Ausstehende Speicheränderungen',
-    description: 'Prüfe die Änderungen, die Hermes im Speicher speichern möchte, bevor sie wirksam werden.',
+    description: 'Prüfe die Änderungen, die vyom im Speicher speichern möchte, bevor sie wirksam werden.',
     loading: 'Ausstehende Speicheränderungen werden geladen…',
     emptyTitle: 'Keine ausstehenden Speicheränderungen',
     emptyDescription:
-      'Hermes hat nichts zur Prüfung. Neue Speicher-Schreibvorgänge erscheinen hier, wenn die Genehmigung aktiv ist.',
+      'vyom hat nichts zur Prüfung. Neue Speicher-Schreibvorgänge erscheinen hier, wenn die Genehmigung aktiv ist.',
     originBackground: 'Hintergrund-Review',
     originForeground: 'Vorgeschlagene Änderung',
     originUnknown: 'Änderung am Speicher',
@@ -48,9 +48,9 @@ export const deMemoryLayers: MemoryLayersTranslations = {
     stale: 'Veraltet',
     unpinned: 'Nicht prüfbar',
     staleWhy:
-      'Der Eintrag hat sich geändert, nachdem dies vorgeschlagen wurde, daher kann die Änderung nicht so übernommen werden. Verwirf sie und bitte Hermes erneut.',
+      'Der Eintrag hat sich geändert, nachdem dies vorgeschlagen wurde, daher kann die Änderung nicht so übernommen werden. Verwirf sie und bitte vyom erneut.',
     unpinnedWhy:
-      'Hermes findet den Eintrag nicht, auf dem diese Änderung beruht. Verwirf sie und bitte Hermes erneut.',
+      'vyom findet den Eintrag nicht, auf dem diese Änderung beruht. Verwirf sie und bitte vyom erneut.',
     approve: 'Übernehmen',
     discard: 'Verwerfen',
     approveAll: 'Alle übernehmen',
